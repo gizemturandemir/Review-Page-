@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mamba Landing Page</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+
+  <body class="bg-gray-100 text-gray-800">
+    <main class="container mx-auto px-4">
+      <!-- Navbar -->
+      <header>
+        <nav
+          class="flex h-16 items-center justify-between bg-white px-6 shadow-md rounded-b-lg"
+        >
+          <p class="text-2xl font-bold text-violet-600">Mamba</p>
+          <ul class="flex items-center gap-6 text-gray-600">
+            <li><a href="#" class="hover:text-violet-500">Home</a></li>
+            <li><a href="#" class="hover:text-violet-500">Features</a></li>
+            <li><a href="#" class="hover:text-violet-500">About</a></li>
+            <li>
+              <button
+                class="bg-violet-600 hover:bg-violet-700 px-4 py-2 rounded text-white transition"
+              >
+                Sign Up
+              </button>
+            </li>
+          </ul>
+        </nav>
+      </header>
+
+      <!-- Hero -->
+      <section class="mt-16 flex flex-col md:flex-row items-center gap-10">
+        <div
+          class="flex-1 flex flex-col justify-center bg-white p-10 rounded-lg shadow-md"
+        >
+          <h3 class="text-sm font-semibold text-violet-500 uppercase mb-2">
+            Mamba Design System
+          </h3>
+          <h2 class="text-5xl font-extrabold mb-4 leading-tight">
+            Build your next <span class="text-violet-600">Landing Page</span>
+            with ease
+          </h2>
+          <p class="mb-6 text-gray-600">
+            Modern, fast and fully responsive layouts built with Tailwind CSS.
+            Start your next project with a clean and elegant design.
+          </p>
+          <form class="flex flex-col gap-3">
+            <input
+              type="text"
+              placeholder="Your Name"
+              class="rounded border px-3 py-2"
+            />
+            <input
+              type="email"
+              placeholder="Your Email"
+              class="rounded border px-3 py-2"
+            />
+            <button
+              type="submit"
+              class="rounded bg-violet-600 hover:bg-violet-700 py-2 text-white font-semibold transition"
+            >
+              Join The Wait List
+            </button>
+          </form>
+        </div>
+
+        <div class="flex-1">
+          <img
+            src="https://picsum.photos/700/500"
+            alt="Preview"
+            class="h-full w-full rounded-lg object-cover shadow-lg"
+          />
+        </div>
+      </section>
+
+      <!-- How It Works -->
+      <section id="details" class="mt-20 text-center">
+        <h3 class="text-violet-500 font-semibold uppercase">How It Works</h3>
+        <h2 class="text-4xl font-bold mb-8">Building with Mamba is Simple</h2>
+        <div class="flex flex-col md:flex-row gap-6">
+          <article
+            class="flex-1 bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition"
+          >
+            <p
+              class="mx-auto mb-4 flex h-10 w-10 items-center justify-center rounded-full bg-violet-500 text-lg text-white font-bold"
+            >
+              1
+            </p>
+            <p>Start with our base components and prebuilt layouts.</p>
+          </article>
+
+          <article
+            class="flex-1 bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition"
+          >
+            <p
+              class="mx-auto mb-4 flex h-10 w-10 items-center justify-center rounded-full bg-violet-500 text-lg text-white font-bold"
+            >
+              2
+            </p>
+            <p>Customize styles easily using Tailwind’s utility classes.</p>
+          </article>
+
+          <article
+            class="flex-1 bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition"
+          >
+            <p
+              class="mx-auto mb-4 flex h-10 w-10 items-center justify-center rounded-full bg-violet-500 text-lg text-white font-bold"
+            >
+              3
+            </p>
+            <p>Deploy fast and make a beautiful impression.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Testimonial -->
+      <section class="mt-20 flex flex-col md:flex-row gap-10 items-center">
+        <div class="flex-1">
+          <img
+            src="https://picsum.photos/600/400"
+            alt="Preview"
+            class="h-full w-full rounded-lg object-cover shadow-lg"
+          />
+        </div>
+        <article
+          class="flex flex-1 flex-col justify-center bg-white p-10 rounded-lg shadow-md"
+        >
+          <div
+            class="mx-auto mb-6 flex h-16 w-16 items-center justify-center rounded-full bg-violet-100"
+          >
+            <svg
+              class="h-8 w-8 text-violet-600"
+              fill="currentColor"
+              viewBox="0 0 20 20"
+            >
+              <path d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" />
+            </svg>
+          </div>
+          <blockquote class="mb-6 text-gray-600 italic">
+            “Mamba made our design process 3x faster. It's simple and elegant.”
+          </blockquote>
+          <p class="font-semibold text-gray-700">
+            Leroy Jenkins <br />
+            <span class="text-gray-500 text-sm">CEO, Example Co.</span>
+          </p>
+          <div class="mt-6 flex justify-center space-x-2">
+            <span class="h-2 w-2 rounded-full bg-violet-600"></span>
+            <span class="h-2 w-2 rounded-full bg-gray-300"></span>
+            <span class="h-2 w-2 rounded-full bg-gray-300"></span>
+          </div>
+        </article>
+      </section>
+
+      <!-- CTA -->
+      <section
+        class="mt-20 bg-violet-600 text-white text-center py-16 rounded-lg shadow-md"
+      >
+        <h2 class="text-5xl font-extrabold mb-6">Create With Us</h2>
+        <p class="text-xl max-w-3xl mx-auto">
+          Join a growing community of designers and developers building
+          responsive, scalable, and beautiful products.
+        </p>
+      </section>
+
+      <!-- Footer -->
+      <footer
+        class="mt-20 flex flex-col md:flex-row items-center justify-between bg-white px-6 py-4 shadow-inner rounded-t-lg"
+      >
+        <p class="text-xl font-bold text-violet-600">Mamba</p>
+        <ul class="flex items-center gap-4 text-gray-600 mt-3 md:mt-0">
+          <li><a href="#" class="hover:text-violet-500">Mail</a></li>
+          <li><a href="#" class="hover:text-violet-500">Twitter</a></li>
+          <li><a href="#" class="hover:text-violet-500">GitHub</a></li>
+        </ul>
+      </footer>
+    </main>
+  </body>
+</html>
